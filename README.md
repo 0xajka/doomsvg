@@ -2,7 +2,9 @@
 
 [![Doom, first level. Click to play.](screenshot.png)](https://0xajka.github.io/doomsvg/doom.svg)
 
-**[Play it in your browser](https://0xajka.github.io/doomsvg/doom.svg)**, or download `doom.svg` and open it in one.
+**It runs in a web browser from nothing but the SVG.** The engine, levels, graphics, sound and music are all inside that one file.
+
+[Play it here](https://0xajka.github.io/doomsvg/doom.svg), or download `doom.svg` and open it in a browser, even offline.
 GitHub shows SVGs as still pictures, so the game doesn't run on this page.
 
 `doom.svg` holds the original Doom engine compiled to WebAssembly, the unmodified
