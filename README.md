@@ -1,5 +1,10 @@
 # Doom in an SVG
 
+[![Doom, first level. Click to play.](screenshot.png)](https://0xajka.github.io/doomsvg/doom.svg)
+
+**[Play it in your browser](https://0xajka.github.io/doomsvg/doom.svg)**, or download `doom.svg` and open it in one.
+GitHub shows SVGs as still pictures, so the game doesn't run on this page.
+
 `doom.svg` holds the original Doom engine compiled to WebAssembly, the unmodified
 shareware episode (doom1.wad v1.9, freely distributable, not for sale), and a page
 script that draws, plays sound and reads the controls.
